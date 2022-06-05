@@ -192,10 +192,29 @@ Device 0: "Tesla K80"
 deviceQuery, CUDA Driver = CUDART, CUDA Driver Version = 10.1, CUDA Runtime Version = 10.1, NumDevs = 1, Device0 = Tesla K80
 Result = PASS
 ```
+如果显示了PASS说明CUAA安装成功
 
 CUDA 的各种特性：纹理内存 (texture memory)、常量内存 (constant memory)、共享内存 (shared memory)、块 (block)、线程 (thread)、统一寻址 (unified addressing) 都包含在以上信息中。了解这些特性是进行 CUDA C/C++ 编程的基础。
 
 以上就是说明了cuda已经安装完成了
+
+
+或者，也可以这样去判断是否安装完成
+
+```
+apt install nvidia-settings
+nvidia-settings
+```
+如果出现这个界面可以看到 NVIDIA Driver Version：XXX.XX，这就代表nvidia-setting安装正常。
+
+5. NVIDIA切换显卡
+
+```
+apt install nvidia-prime
+sudo prime-select nvidia # 切换nvidia显卡
+sudo prime-select intel  # 切换intel显卡
+sudo prime-select query  # 查看当前使用的显卡
+```
 
 # 参考文献：
 
