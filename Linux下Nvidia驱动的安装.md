@@ -66,13 +66,11 @@ sudo sh ./NVIDIA-Linux-x86_64-440.82.run --no-opengl-files
 
 一路安装下去。
 
-然后再执行
 
-`cat /var/log/nvidia-install.log`
 
 然后再输入
 
-`vidia-smi`
+`nvidia-smi`
 
 如果顺利的话会有
 ![nvidia驱动信息](https://img-blog.csdnimg.cn/2021042112501664.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzQ0OTYxODY5,size_16,color_FFFFFF,t_70)
