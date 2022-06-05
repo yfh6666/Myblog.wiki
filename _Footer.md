@@ -1,1 +1,0 @@
-[Linux下Nvidia驱动的安装](https://github.com/yfh6666/Myblog/wiki/Linux%E4%B8%8BNvidia%E9%A9%B1%E5%8A%A8%E7%9A%84%E5%AE%89%E8%A3%85) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
