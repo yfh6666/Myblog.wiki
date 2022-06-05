@@ -7,12 +7,13 @@
 每次进入，都需要使用以下命令
 
 ```
-
 (base) fanjh@917-02:~$ conda activate pytorch
-(pytorch) fanjh@917-02:~$ 
 ```
 
-如果出现Your shell has not been properly configured to use 'conda activate'.
+如果出现
+ Your shell has not been properly configured to use 'conda activate'  
+
+
 
 输入:
 
@@ -23,23 +24,23 @@ source activate
 之后，我们需要进行安装pytorch。
 进入[Pytorch官网](https://pytorch.org/)
 
-**注意，这个时候需要确保是在当前环境里的。**
+**注意，这个时候需要确保是在当前环境里的安装pytorch的。**
+
+
+![](https://github.com/yfh6666/Myblog/blob/main/2.png?raw=true)
 
 `conda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch`  
 
 速度还行
 
-注意观察pytorch的安装路径。
-
-安装在
-
-`/home/yfh/anaconda3/envs/pytorch`
 
 
 
 # 验证是否安装成功
 
-首先，
+首先，进入已经创建的环境内。
+
+然后
 
 ```
 python
