@@ -1,9 +1,9 @@
 # 开始安装Nvida驱动
 
-1. bios禁用secure boot 
+## bios禁用secure boot 
 设置为disable。
 
-2. 禁用nouveau驱动。
+## 禁用nouveau驱动。
 
    - 先检测是否有nouveau驱动
 
@@ -36,7 +36,7 @@ options nouveau modeset=0
 `lsmod | grep nouveau  # 没输出代表禁用生效 `
 
 
-3. 下载Nvidia驱动
+## 下载Nvidia驱动
 
 在官网上下载[驱动官网](https://www.nvidia.cn/Download/index.aspx?lang=cn)
 
@@ -44,11 +44,11 @@ options nouveau modeset=0
 
 
 
-4. 停止可视化桌面
+## 停止可视化桌面
 
 `sudo telinit 3`
 
-5. 开始安装驱动。
+## 开始安装驱动。
 
 
 注意，首先先到Download文件夹内：
@@ -86,19 +86,19 @@ sudo sh ./NVIDIA-Linux-x86_64-440.82.run --no-opengl-files
 
 # 安装Cuda
 
-1. 官网下载cuda本地可执行run文件
+## 官网下载cuda本地可执行run文件
 
 安装指定版本的Cuda。文件比较大，需要一段时间下载。
 
-2. 安装cuda
+## 安装cuda
 
 `sudo sh cuda_10.1.243_418.87.00_linux.run `
 
 注意，这段时间比较长，要等等。
 
-驱动（driver）不用装了，其他的都装上
+会出现一系列的安装包，其中，驱动（driver）不用装了，其他的都装上。就是将driver前面的x给取消掉。
 
-3. 配置环境变量
+## 配置环境变量
 
 首先，先搞清楚cuda的文件位置。
 
@@ -126,7 +126,7 @@ export PATH=$PATH:/usr/local/cuda-11.7/bin
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-11.7/lib64:/usr/lib/x86_64-linux-gnu
 ```
 
-4. 安装验证：
+## 安装验证：
 
 首先测试cuda，nvcc命令是否可用
 
@@ -207,7 +207,7 @@ nvidia-settings
 ```
 如果出现这个界面可以看到 NVIDIA Driver Version：XXX.XX，这就代表nvidia-setting安装正常。
 
-5. NVIDIA切换显卡
+## NVIDIA切换显卡
 
 ```
 apt install nvidia-prime
