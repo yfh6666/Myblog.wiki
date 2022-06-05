@@ -16,21 +16,19 @@
 
 ` sudo vim ~/.bashrc`
 
-最后加入：
+最下面加入：
 
 
 ` export PATH="/home/xxx/anaconda3/bin:$PATH"`
 
-这里的xxx就是用户名，这个可以直接
-
+这里的xxx就是用户名，这个可以直接利用
 `cd /home`
-
 去查看用户名。
 
-重启
+然后重启
 
 4. 验证安装
 
 `conda --version`
-
+如果出现了版本号，就说明安装成功了。
 
