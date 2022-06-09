@@ -13,7 +13,7 @@
 ## 更新源
 
 [Ubuntu 22.04 更换国内源 清华源 阿里源 中科大源 163源](https://www.linuxmi.com/ubuntu-22-04-apt-sources-list.html)
-
+这里，还是注意，多换个源
 **更换源是首要做的。**
 
 ## 安装下一些工具
